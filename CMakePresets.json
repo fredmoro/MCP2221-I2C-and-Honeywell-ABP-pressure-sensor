@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "vs2022-x64",
+      "displayName": "Visual Studio 2022 x64",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/x64",
+      "installDir": "${sourceDir}/dist/x64"
+    },
+    {
+      "name": "vs2022-win32",
+      "displayName": "Visual Studio 2022 Win32 (32-bit DLL)",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "Win32",
+      "binaryDir": "${sourceDir}/build/win32",
+      "installDir": "${sourceDir}/dist/win32"
+    }
+  ],
+  "buildPresets": [
+    { "name": "x64-debug",     "configurePreset": "vs2022-x64",   "configuration": "Debug" },
+    { "name": "x64-release",   "configurePreset": "vs2022-x64",   "configuration": "Release" },
+    { "name": "win32-release", "configurePreset": "vs2022-win32", "configuration": "Release" }
+  ]
+}
